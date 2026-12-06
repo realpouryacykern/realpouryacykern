@@ -2,7 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Bungee+Tint&size=29&pause=1000&color=0692F7&width=435&lines=Data++Analyst" alt="Typing SVG" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Anton&size=29&pause=1000&color=0692F7&width=435&lines=ASK+ME+ABOUT+%3A+Power+BI+-++SQL+-+PYTHON" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Anton&size=29&pause=1000&color=0692F7&width=435&lines=ASK+ME+ABOUT+%3A+PowerBI+-++SQL+-+PYTHON" alt="Typing SVG" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Anton&size=29&pause=1000&color=0692F7&width=435&lines=CONNECT+ME+%3A+" alt="Typing SVG" />
 <p align="LEFT">
