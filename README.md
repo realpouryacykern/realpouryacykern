@@ -14,7 +14,7 @@
 <a href="" target="blank"><img width="60" height="60" alt="image" src="https://github.com/user-attachments/assets/069f32bb-c35d-4cb2-b218-be37db0b1c21" /></a>
 
 <br><br><br>
-<img src="https://readme-typing-svg.demolab.com?font=Anton&size=29&pause=1000&color=0692F7&width=435&lines=Favorite+%26+Location's+%3A" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Anton&size=29&pause=1000&color=0692F7&width=435&lines=My+Favorite+Location's+%3A" alt="Typing SVG" />
 <p align="LEFT">
 <img width="110" height="110" alt="image" src="https://github.com/user-attachments/assets/802ac4b5-7e12-4b0e-ae81-4a8f15b17f0b" /><img width="110" height="110" alt="image" src="https://github.com/user-attachments/assets/8dcd300d-3e09-480a-953d-1d586ee41485" />
 
